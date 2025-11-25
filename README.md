@@ -54,6 +54,8 @@ Open and run the `RealEstatePridiction.ipynb` notebook. The notebook contains ce
 
 After re-fitting, re-run the cells that `pickle.dump()` these artifacts to overwrite them.
 
+## Link:- https://real-estate-house-price-prediction.streamlit.app
+
 ## Troubleshooting
 - If `app.py` shows a missing dependency error, ensure you're running Streamlit with the same Python that has the packages installed (use `./.venv/bin/python` as shown above).
 - You may see this warning when the app runs: "X has feature names, but OneHotEncoder was fitted without feature names". This occurs because the encoder was fitted on NumPy arrays; to remove it, re-fit the encoder/transformer using DataFrame inputs in the notebook and re-save the pickles.
