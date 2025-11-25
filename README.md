@@ -1,5 +1,7 @@
 # Real Estate Price Prediction (Bengaluru)
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://real-estate-house-price-prediction.streamlit.app/)
+
 This repository contains a small Streamlit app and a training notebook for predicting house prices in Bengaluru.
 
 **What’s included**
